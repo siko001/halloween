@@ -34,7 +34,7 @@ const Final = () => {
 			<Container>
 				<Bottom>
 					<a className="enter" href="https://neilmallia.com/">Dare To Enter?</a>
-					<div>A Halloween story by Neil Mallia, co-founder of <a href="https://atxdigital.mt/">ATX Digital</a>.</div>
+					<div>A Halloween story by <a href="https://neilmallia.com/">Neil Mallia</a>, co-founder of <a href="https://atxdigital.mt/">ATX Digital</a>.</div>
 				</Bottom>
 			</Container>
 		</Section>
