@@ -17,14 +17,24 @@ const Container = styled.div`
 const Bottom = styled.div`
 	display: flex;
 	justify-content: center;
-	align-items: baseline;
+	align-items: center;
+	flex-direction: column;
+	text-align: center;
+	gap: 1rem;
+	padding: 0 1rem;
+	color: #f1e7e7;
+	font: 1rem/1.6 system-ui, sans-serif;
+	a { color: inherit; text-underline-offset: .2em; }
+	a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+	.enter { font: 2rem/1.4 Chiller, sans-serif; text-transform: uppercase; letter-spacing: 3px; color: #ff6868; }
 `;
 const Final = () => {
 	return (
 		<Section>
 			<Container>
 				<Bottom>
-					<button>Dare To Enter?</button>
+					<a className="enter" href="https://neilmallia.com/">Dare To Enter?</a>
+					<div>A Halloween story by Neil Mallia, co-founder of <a href="https://atxdigital.mt/">ATX Digital</a>.</div>
 				</Bottom>
 			</Container>
 		</Section>
